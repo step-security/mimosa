@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "hytromo/mimosa",
+    "synced_tag": "v0.2.4",
+    "synced_commit": "59ae034529347d7770e086ae367952d854c36628",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@4.15.0",
+    "node_version": "24",
+    "script": "build"
+  }
+}
